@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">Pesquisa de satisfação</h1>
+    <p id="description">Obrigado por responder a este formulário rápido para nos ajudar a melhorar.</p>
+    <form id="survey-form">
+     <div>
+      <label id="name-label" for="name">Nome</label>
+      <input type="text" id="name" placeholder="escreva seu nome" required>
+     </div>
+
+     <div>
+      <label id="email-label" for="email">Email</label>
+      <input type="email" id="email" placeholder="escreva seu email" required>
+     </div>
+
+     <div>
+      <label id="number-label" for="number">Numero</label>
+      <input id="number" type="number" min="1" max="100" placeholder="coloque seu numero" required>
+     </div>
+     <select id="dropdown">
+      <option value="option1">Opção 1</option>
+      <option value="option2">Opção 2</option>
+     </select>
+     <input type="radio" name="contact" value="email">Email
+     <input type="radio" name="contact" value=="phone">Numero
+
+     <input type="checkbox" id="opt-news" name="topics" value="news"> News
+     <input type="checkbox" id="opt-tech" name="topics" value="tech"> Tech
+     <input type="checkbox" id="opt-sports" name="topics" value="sports"> Sports
+
+     <textarea></textarea>
+     <input id="submit" type="submit">
+    </form>
+  </body>
+</html>
